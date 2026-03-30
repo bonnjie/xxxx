@@ -1,0 +1,317 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "左目　じと"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右目　開閉"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "右目　じと"
+		},
+		{
+			"Id": "ParamEyeSize",
+			"GroupId": "",
+			"Name": "目大きさ"
+		},
+		{
+			"Id": "ParamEyeLight",
+			"GroupId": "",
+			"Name": "目ハイライト"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "ParamTears",
+			"GroupId": "",
+			"Name": "涙"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉　上下"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "左眉　角度"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "右眉　上下"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "右眉　角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "左眉　変形"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "右眉　変形"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamPale",
+			"GroupId": "",
+			"Name": "青ざめ"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "照れ"
+		},
+		{
+			"Id": "ParamSweat",
+			"GroupId": "",
+			"Name": "汗"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "ParamHairSide",
+			"GroupId": "",
+			"Name": "髪揺れ　横"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "",
+			"Name": "髪揺れ　後"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamBreathEffect",
+			"GroupId": "",
+			"Name": "息"
+		},
+		{
+			"Id": "ParamBodyY",
+			"GroupId": "",
+			"Name": "体の位置"
+		},
+		{
+			"Id": "ParamLeaning",
+			"GroupId": "",
+			"Name": "かがむ"
+		},
+		{
+			"Id": "ParamHeartBeat",
+			"GroupId": "",
+			"Name": "胸ピク"
+		},
+		{
+			"Id": "ParamHandOnChest",
+			"GroupId": "",
+			"Name": "胸押さえ"
+		},
+		{
+			"Id": "ParamHandOnMouth",
+			"GroupId": "",
+			"Name": "口押さえ"
+		},
+		{
+			"Id": "ParamRibon",
+			"GroupId": "",
+			"Name": "リボン揺れ"
+		},
+		{
+			"Id": "ParamArmLeft",
+			"GroupId": "",
+			"Name": "左腕"
+		},
+		{
+			"Id": "ParamArmSwitch",
+			"GroupId": "",
+			"Name": "圧迫"
+		},
+		{
+			"Id": "ParamBeatVentricle",
+			"GroupId": "",
+			"Name": "心室鼓動"
+		},
+		{
+			"Id": "ParamBeatVentricleCompression",
+			"GroupId": "",
+			"Name": "心室締付け鼓動"
+		},
+		{
+			"Id": "ParamBeatRightAtrium",
+			"GroupId": "",
+			"Name": "右心房鼓動"
+		},
+		{
+			"Id": "ParamBeatLeftAtrium",
+			"GroupId": "",
+			"Name": "左心房鼓動"
+		},
+		{
+			"Id": "ParamMassage",
+			"GroupId": "",
+			"Name": "マッサージ"
+		},
+		{
+			"Id": "ParamAVNodeLamp",
+			"GroupId": "",
+			"Name": "AVノードメーター"
+		},
+		{
+			"Id": "ParamSANodeLamp",
+			"GroupId": "",
+			"Name": "SAノードメーター"
+		},
+		{
+			"Id": "ParamPurkinjeFiberLamp",
+			"GroupId": "",
+			"Name": "心室メーター"
+		},
+		{
+			"Id": "ParamPowerLamp",
+			"GroupId": "",
+			"Name": "電源"
+		},
+		{
+			"Id": "ParamElectricalDischarge",
+			"GroupId": "",
+			"Name": "放電"
+		},
+		{
+			"Id": "ParamXray",
+			"GroupId": "",
+			"Name": "透過"
+		},
+		{
+			"Id": "ParamXrayBone",
+			"GroupId": "",
+			"Name": "肋骨透過"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "Part8",
+			"Name": "頭"
+		},
+		{
+			"Id": "Part9",
+			"Name": "首"
+		},
+		{
+			"Id": "Part10",
+			"Name": "体"
+		},
+		{
+			"Id": "Part3",
+			"Name": "左目"
+		},
+		{
+			"Id": "Part4",
+			"Name": "右目"
+		},
+		{
+			"Id": "Part6",
+			"Name": "横髪"
+		},
+		{
+			"Id": "Part2",
+			"Name": "前髪"
+		},
+		{
+			"Id": "Part5",
+			"Name": "後ろ髪"
+		},
+		{
+			"Id": "Part11",
+			"Name": "服"
+		},
+		{
+			"Id": "Part",
+			"Name": "心臓"
+		},
+		{
+			"Id": "Part12",
+			"Name": "Xray"
+		}
+	],
+	"CombinedParameters": [
+		[
+			"ParamAngleX",
+			"ParamAngleY"
+		],
+		[
+			"ParamEyeBallX",
+			"ParamEyeBallY"
+		],
+		[
+			"ParamBrowLY",
+			"ParamBrowLAngle"
+		],
+		[
+			"ParamBrowRY",
+			"ParamBrowRAngle"
+		],
+		[
+			"ParamMouthForm",
+			"ParamMouthOpenY"
+		],
+		[
+			"ParamBeatVentricle",
+			"ParamBeatVentricleCompression"
+		],
+		[
+			"ParamXray",
+			"ParamXrayBone"
+		]
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"Version": 3,
+	"Meta": {
+		"Duration": 0.483,
+		"Fps": 60.0,
+		"Loop": true,
+		"AreBeziersRestricted": false,
+		"CurveCount": 1,
+		"TotalSegmentCount": 2,
+		"TotalPointCount": 5,
+		"UserDataCount": 0,
+		"TotalUserDataSize": 0
+	},
+	"Curves": [
+		{
+			"Target": "Parameter",
+			"Id": "ParamCompression",
+			"Segments": [
+				0,
+				15,
+				1,
+				0.156,
+				15,
+				0.311,
+				0,
+				0.467,
+				0,
+				0,
+				0.483,
+				0
+			]
+		}
+	]
+}

@@ -1,0 +1,144 @@
+{
+	"Version": 3,
+	"Meta": {
+		"Duration": 0.683,
+		"Fps": 60.0,
+		"Loop": true,
+		"AreBeziersRestricted": false,
+		"CurveCount": 6,
+		"TotalSegmentCount": 16,
+		"TotalPointCount": 38,
+		"UserDataCount": 0,
+		"TotalUserDataSize": 0
+	},
+	"Curves": [
+		{
+			"Target": "Parameter",
+			"Id": "ParamEyeLOpen",
+			"Segments": [
+				0,
+				0,
+				0,
+				0.167,
+				0,
+				1,
+				0.222,
+				0,
+				0.278,
+				0.5,
+				0.333,
+				0.5,
+				1,
+				0.406,
+				0.5,
+				0.478,
+				0,
+				0.55,
+				0,
+				1,
+				0.589,
+				0,
+				0.628,
+				1,
+				0.667,
+				1,
+				0,
+				0.683,
+				1
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Id": "ParamEyeROpen",
+			"Segments": [
+				0,
+				0,
+				0,
+				0.167,
+				0,
+				1,
+				0.222,
+				0,
+				0.278,
+				0.5,
+				0.333,
+				0.5,
+				1,
+				0.406,
+				0.5,
+				0.478,
+				0,
+				0.55,
+				0,
+				1,
+				0.589,
+				0,
+				0.628,
+				1,
+				0.667,
+				1,
+				0,
+				0.683,
+				1
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Id": "ParamLeaning",
+			"Segments": [
+				0,
+				20,
+				1,
+				0.222,
+				20,
+				0.444,
+				0,
+				0.667,
+				0,
+				0,
+				0.683,
+				0
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Id": "ParamHandOnChest",
+			"Segments": [
+				0,
+				1,
+				1,
+				0.139,
+				1,
+				0.278,
+				0,
+				0.417,
+				0,
+				0,
+				0.683,
+				0
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Id": "ParamArmLeft",
+			"Segments": [
+				0,
+				0,
+				0,
+				0.683,
+				0
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Id": "ParamArmSwitch",
+			"Segments": [
+				0,
+				0,
+				0,
+				0.683,
+				0
+			]
+		}
+	]
+}
